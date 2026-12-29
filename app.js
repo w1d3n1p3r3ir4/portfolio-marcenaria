@@ -1,17 +1,17 @@
 /* ==========================================================================
-   ATELIER FORMA — Interactive Portfolio Engine
+   WM Marcenaria — Interactive Portfolio Engine
    Edite SITE_CONFIG e PROJECTS abaixo para personalizar seu portfólio.
    ========================================================================== */
 
 const SITE_CONFIG = {
-  brand: "ATELIER FORMA",
+  brand: "WM Marcenaria",
   role: "Marcenaria Sob Medida & Design de Interiores",
   location: "Brasil · Projetos Residenciais e Comerciais",
-  email: "contato@atelierforma.com.br",
+  email: "contato@wmmarcenaria.com.br",
   whatsapp: "(88) 98879-5704",
   whatsappNumber: "5588988795704", // Somente números com DDI (55) + DDD + número
-  whatsappMessage: "Olá! Vim pelo portfólio e gostaria de solicitar um orçamento de móveis sob medida.",
-  instagram: "@atelierforma.marcenaria",
+  whatsappMessage: "Olá! Vim pelo portfólio da WM Marcenaria e gostaria de solicitar um orçamento de móveis sob medida.",
+  instagram: "@wmmarcenaria",
   bioLead:
     "Transformamos espaços residenciais e comerciais através de marcenaria arquitetônica de precisão, materiais selecionados e acabamento impecável.",
   bioBody:

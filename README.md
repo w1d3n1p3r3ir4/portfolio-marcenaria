@@ -1,4 +1,4 @@
-# Portfólio Interativo — Marcenaria & Interiores Sob Medida
+# WM Marcenaria — Marcenaria & Interiores Sob Medida
 
 Site interativo híbrido combinando **galeria escura 3D** (com fundo facetado, filtros e carrossel 3D horizontal), **páginas de case editoriais claras** e um **catálogo completo de 95 madeiras e MDFs** organizados por fabricante com modelos de móveis aplicados, amostras de textura em alta definição e conceitos.
 
