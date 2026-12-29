@@ -512,10 +512,10 @@ window.__CATALOG_WOODS__ = [
     "family": "Amadeirados",
     "swatchKey": "berneck_chiaro",
     "furnKey": "furn_berneck_chiaro",
-    "furnitureModel": "Closet & Armário Sob Medida",
+    "furnitureModel": "Suíte Contemporânea & Painéis Piso-Teto",
     "furnImg": "assets/furniture/furn_berneck_chiaro.webp",
     "img": "assets/woods/berneck_chiaro.webp",
-    "concept": "Padrão Chiaro da Berneck em Textura Vel, caracterizado por presença marcante em tons profundos e elegantes que elevam o contraste arquitetônico. Seus veios naturais e toque tátil de alta fidelidade criam superfícies envolventes, ideais para closet & armário sob medida em composição com pedras naturais, metais escuros ou cores neutras."
+    "concept": "Padrão Chiaro da Berneck (Textura Vel), um amadeirado ultra claro de veios suaves e toque aveludado que traz serenidade e amplitude ao ambiente. Ideal para painéis de parede contínuos piso-teto, bancos e aparadores suspensos em suítes contemporâneas com serralheria preta, LED indireto e piso em cimento queimado."
   },
   {
     "id": "berneck_cinamomo",
