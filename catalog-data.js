@@ -498,10 +498,10 @@ window.__CATALOG_WOODS__ = [
     "family": "Amadeirados",
     "swatchKey": "berneck_castaine",
     "furnKey": "furn_berneck_castaine",
-    "furnitureModel": "Adega & Bar Sob Medida",
+    "furnitureModel": "Living Contemporâneo & Painel com LED",
     "furnImg": "assets/furniture/furn_berneck_castaine.webp",
     "img": "assets/woods/berneck_castaine.webp",
-    "concept": "Padrão Castaine da Berneck em Textura Tatto, caracterizado por tonalidade clara e luminosa que amplia visualmente o ambiente com leveza contemporânea. Seus veios naturais e toque tátil de alta fidelidade criam superfícies envolventes, ideais para adega & bar sob medida em composição com pedras naturais, metais escuros ou cores neutras."
+    "concept": "Padrão Castaine da Berneck (Textura Tatto), uma madeira escura sofisticada com veios lineares elegantes e acabamento aveludado. Ideal para envolver livings contemporâneos, sancas e pórticos com iluminação LED embutida, mesas de centro e painéis decorativos em contraste com tecidos claros."
   },
   {
     "id": "berneck_chiaro",
