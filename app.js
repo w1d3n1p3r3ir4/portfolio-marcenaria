@@ -8,8 +8,8 @@ const SITE_CONFIG = {
   role: "Marcenaria Sob Medida & Design de Interiores",
   location: "Brasil · Projetos Residenciais e Comerciais",
   email: "contato@atelierforma.com.br",
-  whatsapp: "(11) 99999-0000",
-  whatsappNumber: "5511999990000", // Somente números com DDI (55) + DDD + número
+  whatsapp: "(88) 98879-5704",
+  whatsappNumber: "5588988795704", // Somente números com DDI (55) + DDD + número
   whatsappMessage: "Olá! Vim pelo portfólio e gostaria de solicitar um orçamento de móveis sob medida.",
   instagram: "@atelierforma.marcenaria",
   bioLead:
