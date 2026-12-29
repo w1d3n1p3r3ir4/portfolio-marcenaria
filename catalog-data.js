@@ -638,10 +638,10 @@ window.__CATALOG_WOODS__ = [
     "family": "Amadeirados",
     "swatchKey": "berneck_louro-preto",
     "furnKey": "furn_berneck_louro-preto",
-    "furnitureModel": "Lavabo Contemporâneo & Painel Piso-Teto",
+    "furnitureModel": "Painel Chevron Piso-Teto & Hall Social",
     "furnImg": "assets/furniture/furn_berneck_louro-preto.webp",
     "img": "assets/woods/berneck_louro-preto.webp",
-    "concept": "Padrão Louro Preto da Berneck (Textura Grann), uma madeira nobre escura de veios alongados e forte personalidade visual. Excelente para revestimento de painéis piso-teto em lavabos autorais, ambientes comerciais e projetos contemporâneos que combinam espelhos orgânicos, pedras escuras e arte urbana."
+    "concept": "Padrão Louro Preto da Berneck (Textura Grann), uma madeira nobre escura de veios profundos e forte presença arquitetônica. Destaque em painéis piso-teto com paginação geométrica chevron (espinha de peixe) em halls e galerias sociais, harmonizando com mármores claros, cortinas fluidas e mobiliário escultural."
   },
   {
     "id": "berneck_nogal-artezzano",
