@@ -680,10 +680,10 @@ window.__CATALOG_WOODS__ = [
     "family": "Amadeirados",
     "swatchKey": "berneck_nogal-sevilha",
     "furnKey": "furn_berneck_nogal-sevilha",
-    "furnitureModel": "Lounge Boutique & Painel Boiserie",
+    "furnitureModel": "Lavanderia Criativa & Prateleiras com Cabideiro",
     "furnImg": "assets/furniture/furn_berneck_nogal-sevilha.webp",
     "img": "assets/woods/berneck_nogal-sevilha.webp",
-    "concept": "Padrão Nogal Sevilha da Berneck (Textura Poro), uma nogueira dourada e acolhedora com poros delicados que valorizam projetos comerciais e residenciais. Destaque em painéis boiserie amadeirados, lounges boutique, estantes expositoras com prateleiras lineares e composições com palhinha natural e jardim vertical."
+    "concept": "Padrão Nogal Sevilha da Berneck (Textura Poro), uma nogueira dourada de veios marcantes e poros naturais que traz acolhimento e personalidade a espaços funcionais. Ideal para prateleiras engrossadas com cabideiro integrado, bancadas curvas e lavanderias criativas em contraste com cores vibrantes."
   },
   {
     "id": "berneck_parquet",
