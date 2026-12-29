@@ -750,10 +750,10 @@ window.__CATALOG_WOODS__ = [
     "family": "Amadeirados",
     "swatchKey": "berneck_solanum",
     "furnKey": "furn_berneck_solanum",
-    "furnitureModel": "Recepção & Balcão Comercial",
+    "furnitureModel": "Mesa de Jantar Industrial & Cimento Queimado",
     "furnImg": "assets/furniture/furn_berneck_solanum.webp",
     "img": "assets/woods/berneck_solanum.webp",
-    "concept": "Padrão Solanum da Berneck em Textura Grann, caracterizado por equilíbrio caloroso de tons médios que entrega versatilidade e sofisticação atemporal. Seus veios naturais e toque tátil de alta fidelidade criam superfícies envolventes, ideais para recepção & balcão comercial em composição com pedras naturais, metais escuros ou cores neutras."
+    "concept": "Padrão Solanum da Berneck (Textura Grann), com estética rústica contemporânea de nós naturais e tonalidade quente envolvente. Ideal para tampos de mesas de jantar, aparadores, bancadas e mobiliário sob medida combinado com serralheria preta fosca, fibras naturais e pisos em cimento queimado."
   },
   {
     "id": "arauco_acacia-carmel",
