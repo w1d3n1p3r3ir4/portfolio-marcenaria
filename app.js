@@ -29,13 +29,179 @@ const ASSET_MAP = window.__EMBEDDED_ASSETS__ || {
   p2_04: "assets/p2_04.jpg",
   p3_hero: "assets/p3_hero.jpg",
   p3_02: "assets/p3_02.jpg",
-  p3_03: "assets/p3_03.jpg"
+  p3_03: "assets/p3_03.jpg",
+  p5_hero: "assets/p5_hero.jpg",
+  p5_02: "assets/p5_02.jpg",
+  p5_03: "assets/p5_03.jpg",
+  p5_04: "assets/p5_04.jpg",
+  p6_hero: "assets/p6_hero.jpg",
+  p6_02: "assets/p6_02.jpg",
+  p6_03: "assets/p6_03.jpg",
+  p6_04: "assets/p6_04.jpg",
+  p7_hero: "assets/p7_hero.jpg",
+  p7_02: "assets/p7_02.jpg",
+  p7_03: "assets/p7_03.jpg",
+  p7_04: "assets/p7_04.jpg",
+  p8_hero: "assets/p8_hero.jpg",
+  p8_02: "assets/p8_02.jpg",
+  p8_03: "assets/p8_03.jpg"
 };
 
 const PROJECTS = [
   {
-    id: "cozinha-contraste-bronze",
+    id: "cozinha-ilha-torre-ripada",
     index: "01",
+    title: "Cozinha Ilha & Ripado",
+    subtitle: "Fendi Acetinado, Torre Ripada & Ilha em Pedra",
+    category: "Cozinhas",
+    tags: ["Cozinhas", "Minimalista", "Sob Medida"],
+    year: "2026",
+    client: "Residência Alto Padrão",
+    scope: "Ilha Gourmet, Torre Quente Ripada & Armários com LED",
+    hero: ASSET_MAP.p5_hero,
+    summary:
+      "Cozinha contemporânea de alto padrão que combina frentes superiores lisas em MDF fendi acetinado com fita de LED quente embutida, torre quente totalmente revestida em ripado vertical sob medida integrando micro-ondas e geladeira, e marcenaria da ilha central com gavetões em cava 45° sob bancada cascata em pedra natural.",
+    gallery: [
+      { src: ASSET_MAP.p5_hero, caption: "Vista geral da ilha em cascata, pendente dourado e torre quente ripada piso-teto" },
+      { src: ASSET_MAP.p5_02, caption: "Armários aéreos minimalistas com iluminação LED contínua e coluna ripada" },
+      { src: ASSET_MAP.p5_03, caption: "Marcenaria interna da ilha com gavetões profundos em cava 45° e cooktop" },
+      { src: ASSET_MAP.p5_04, caption: "Detalhe do alinhamento milimétrico das gavetas junto à cascata em pedra" }
+    ],
+    materials: [
+      { name: "Fendi Acetinado", spec: "MDF 18mm · Armários aéreos e torre ripada", color: "#b6ada4" },
+      { name: "Off-White Fosco", spec: "MDF 18mm · Gaveteiros da ilha com cava 45°", color: "#ebe7df" },
+      { name: "Pedra Natural Polida", spec: "Ilha central em cascata e bancada da pia", color: "#c9bba7" }
+    ],
+    specs: [
+      { label: "Destaque", value: "Torre Quente Ripada" },
+      { label: "Iluminação", value: "Perfil LED Linear 3000K" },
+      { label: "Puxadores", value: "Cava Usinada 45° Oculta" },
+      { label: "Ilha Central", value: "Gavetões + Porta-Condimentos" }
+    ],
+    credits: [
+      ["Marcenaria & Execução", SITE_CONFIG.brand],
+      ["Tipologia", "Residencial · Cozinha com Ilha"],
+      ["Acabamento Principal", "MDF Fendi Ripado & Off-White Fosco"],
+      ["Diferencial", "Volumetria ripada piso-teto e iluminação LED integrada"],
+      ["Ano", "2026"]
+    ]
+  },
+  {
+    id: "escritorio-executivo-pedra",
+    index: "02",
+    title: "Escritório Executivo",
+    subtitle: "MDF Amadeirado, Padrão Pedra & Metal Dourado",
+    category: "Corporativo",
+    tags: ["Corporativo", "Comercial", "Sob Medida"],
+    year: "2026",
+    client: "Sede Corporativa",
+    scope: "Mesa Diretiva Diagonal, Sala de Reunião & Estantes Aéreas",
+    hero: ASSET_MAP.p6_hero,
+    summary:
+      "Projeto autoral para diretoria e sala de reuniões unindo a nobreza do MDF amadeirado claro à expressividade do MDF padrão pedra marmorizada cinza. A mesa executiva exibe painel frontal geométrico com faixas diagonais intercaladas, acompanhada de mesa de reunião com faixa central em pedra, credenza sob medida e estantes suspensas em serralheria dourada.",
+    gallery: [
+      { src: ASSET_MAP.p6_hero, caption: "Mesa diretiva com painel geométrico diagonal em madeira e padrão pedra" },
+      { src: ASSET_MAP.p6_02, caption: "Mesa de reunião bipartida com faixa central em pedra e estante dourada iluminada" },
+      { src: ASSET_MAP.p6_03, caption: "Credenza lateral com portas em MDF padrão pedra rústica de veios marcantes" },
+      { src: ASSET_MAP.p6_04, caption: "Detalhe do tampo engrossado amadeirado e encontro preciso com as frentes em pedra" }
+    ],
+    materials: [
+      { name: "Carvalho Natural", spec: "MDF 18/36mm engrossado · Tampos e ripas", color: "#d4b898" },
+      { name: "Pedra Cinza Rústica", spec: "MDF melamínico · Portas e faixas decorativas", color: "#7f8481" },
+      { name: "Serralheria Dourada", spec: "Estrutura metálica aérea com pintura automotiva", color: "#bfa054" }
+    ],
+    specs: [
+      { label: "Ambiente", value: "Diretoria & Reuniões" },
+      { label: "Design Frontal", value: "Composição Diagonal" },
+      { label: "Tampos", value: "Engrossados 36mm" },
+      { label: "Serralheria", value: "Estante Suspensa Dourada" }
+    ],
+    credits: [
+      ["Marcenaria & Execução", SITE_CONFIG.brand],
+      ["Tipologia", "Corporativo · Diretoria & Sala de Reunião"],
+      ["Acabamento Principal", "MDF Carvalho Claro + MDF Padrão Pedra"],
+      ["Diferencial", "Paginação geométrica sob medida e integração com serralheria"],
+      ["Ano", "2026"]
+    ]
+  },
+  {
+    id: "mobiliario-industrial-corporativo",
+    index: "03",
+    title: "Linha Industrial",
+    subtitle: "Serralheria Grafite & Marcenaria Corporativa",
+    category: "Corporativo",
+    tags: ["Corporativo", "Comercial", "Sob Medida"],
+    year: "2026",
+    client: "Espaço Corporativo",
+    scope: "Aparador de Copa, Estações de Trabalho & Bancadas",
+    hero: ASSET_MAP.p7_hero,
+    summary:
+      "Linha de mobiliário corporativo em estilo industrial contemporâneo, combinando quadros estruturais em metalon grafite fosco com tampos e prateleiras em MDF amadeirado claro. Inclui aparador multiuso para copa com três níveis e aparadores traseiros, além de bancadas ergonômicas de alta resistência para múltiplas estações de trabalho.",
+    gallery: [
+      { src: ASSET_MAP.p7_hero, caption: "Aparador industrial para copa corporativa em metalon grafite e madeira clara" },
+      { src: ASSET_MAP.p7_02, caption: "Bancada corporativa multi-monitores com tampo amadeirado e estrutura metálica" },
+      { src: ASSET_MAP.p7_03, caption: "Perspectiva superior evidenciando os três níveis de prateleiras e acabamento limpo" },
+      { src: ASSET_MAP.p7_04, caption: "Detalhe de encaixe entre o quadro metálico soldado e o tampo com rodabanca" }
+    ],
+    materials: [
+      { name: "Amadeirado Claro", spec: "MDF 18/25mm · Fita de borda PVC 2mm", color: "#d7be9e" },
+      { name: "Metalon Grafite", spec: "Aço carbono com pintura epóxi fosca", color: "#3d4247" },
+      { name: "Pés Niveladores", spec: "Regulagem fina de piso para estabilidade total", color: "#1c1e21" }
+    ],
+    specs: [
+      { label: "Estrutura", value: "Metalon Soldado & Pintado" },
+      { label: "Aplicação", value: "Copa & Workstations" },
+      { label: "Bordas", value: "Fita PVC Alta Resistência" },
+      { label: "Ergonomia", value: "Norma Corporativa NR-17" }
+    ],
+    credits: [
+      ["Marcenaria & Serralheria", SITE_CONFIG.brand],
+      ["Tipologia", "Corporativo · Copa & Estações de Trabalho"],
+      ["Acabamento Principal", "MDF Amadeirado + Aço Grafite Fosco"],
+      ["Diferencial", "Alta durabilidade estrutural e encaixe milimétrico madeira-metal"],
+      ["Ano", "2026"]
+    ]
+  },
+  {
+    id: "recepcao-paineis-ripados",
+    index: "04",
+    title: "Recepção Ripada",
+    subtitle: "Painéis Amadeirados & Balcão Comercial",
+    category: "Comercial",
+    tags: ["Comercial", "Corporativo", "Sob Medida"],
+    year: "2026",
+    client: "Clínica & Espaço Corporativo",
+    scope: "Balcão de Recepção, Painéis Ripados & Painel de TV",
+    hero: ASSET_MAP.p3_hero,
+    summary:
+      "Ambientação comercial acolhedora projetada para elevar a primeira impressão do cliente. O projeto combina painéis ripados verticais em amadeirado carvalho claro do piso ao teto, testeira ripada com arandela sobre o vidro da sala de espera, balcão de atendimento com nicho embutido e painel de TV com fiação oculta.",
+    gallery: [
+      { src: ASSET_MAP.p3_hero, caption: "Painel ripado piso-teto integrado ao balcão de recepção" },
+      { src: ASSET_MAP.p3_02, caption: "Testeira ripada com iluminação quente sobre a vitrine de vidro" },
+      { src: ASSET_MAP.p3_03, caption: "Painel de TV amadeirado com ripado lateral e passa-fios" }
+    ],
+    materials: [
+      { name: "Carvalho Claro", spec: "MDF amadeirado · Ripas sob medida", color: "#c9ad8d" },
+      { name: "Areia Suave", spec: "Balcão de recepção com nicho embutido", color: "#d7d0c2" },
+      { name: "Luz Quente 3000K", spec: "Integração de arandelas e pendente", color: "#f3d5a5" }
+    ],
+    specs: [
+      { label: "Ambiente", value: "Recepção & Espera" },
+      { label: "Ripado", value: "Usinado Piso-Teto" },
+      { label: "Elétrica", value: "Passa-fios & Interruptores" },
+      { label: "Uso", value: "Alto Tráfego Comercial" }
+    ],
+    credits: [
+      ["Marcenaria & Execução", SITE_CONFIG.brand],
+      ["Tipologia", "Comercial · Clínica / Escritório"],
+      ["Acabamento Principal", "MDF Amadeirado Carvalho Claro"],
+      ["Diferencial", "Integração de iluminação, vidro e elétrica embutida"],
+      ["Ano", "2026"]
+    ]
+  },
+  {
+    id: "cozinha-contraste-bronze",
+    index: "05",
     title: "Cozinha Contraste",
     subtitle: "MDF Branco Acetinado & Perfil Bronze",
     category: "Cozinhas",
@@ -73,7 +239,7 @@ const PROJECTS = [
   },
   {
     id: "cozinha-areia-minimalista",
-    index: "02",
+    index: "06",
     title: "Cozinha Areia",
     subtitle: "Fendi Fosco & Cava Usinada 45°",
     category: "Minimalista",
@@ -110,45 +276,45 @@ const PROJECTS = [
     ]
   },
   {
-    id: "recepcao-paineis-ripados",
-    index: "03",
-    title: "Recepção Ripada",
-    subtitle: "Painéis Amadeirados & Balcão Comercial",
+    id: "lojas-vitrines-comerciais",
+    index: "07",
+    title: "Lojas & Vitrines",
+    subtitle: "Balcões Expositores, Estantes Colmeia & Caixa",
     category: "Comercial",
     tags: ["Comercial", "Sob Medida"],
     year: "2026",
-    client: "Clínica & Espaço Corporativo",
-    scope: "Balcão de Recepção, Painéis Ripados & Painel de TV",
-    hero: ASSET_MAP.p3_hero,
+    client: "Varejo & Lojas Especializadas",
+    scope: "Balcões de Atendimento, Vitrines em Vidro & Painéis Expositores",
+    hero: ASSET_MAP.p8_hero,
     summary:
-      "Ambientação comercial acolhedora projetada para elevar a primeira impressão do cliente. O projeto combina painéis ripados verticais em amadeirado carvalho claro do piso ao teto, testeira ripada com arandela sobre o vidro da sala de espera, balcão de atendimento com nicho embutido e painel de TV com fiação oculta.",
+      "Soluções completas de marcenaria comercial para lojas de varejo, projetadas para destacar produtos, organizar estoque e agilizar o atendimento. Reúne balcões modulares em MDF preto com puxadores perfil bronze e estrutura metálica elevada, painéis expositores brancos com nichos iluminados, estantes colmeia piso-teto, vitrines em vidro temperado e balcão-caixa ergonômico.",
     gallery: [
-      { src: ASSET_MAP.p3_hero, caption: "Painel ripado piso-teto integrado ao balcão de recepção" },
-      { src: ASSET_MAP.p3_02, caption: "Testeira ripada com iluminação quente sobre a vitrine de vidro" },
-      { src: ASSET_MAP.p3_03, caption: "Painel de TV amadeirado com ripado lateral e passa-fios" }
+      { src: ASSET_MAP.p8_hero, caption: "Balcão triplo em MDF preto com perfil bronze e painel expositor branco" },
+      { src: ASSET_MAP.p8_02, caption: "Estante colmeia piso-teto e balcões vitrine com tampos em vidro temperado" },
+      { src: ASSET_MAP.p8_03, caption: "Balcão de atendimento e checkout em estrutura metálica preta e MDF branco" }
     ],
     materials: [
-      { name: "Carvalho Claro", spec: "MDF amadeirado · Ripas sob medida", color: "#c9ad8d" },
-      { name: "Areia Suave", spec: "Balcão de recepção com nicho embutido", color: "#d7d0c2" },
-      { name: "Luz Quente 3000K", spec: "Integração de arandelas e pendente", color: "#f3d5a5" }
+      { name: "Preto TX Fosco", spec: "MDF 18mm · Alta resistência a risco para varejo", color: "#191a1d" },
+      { name: "Branco TX & Vidro", spec: "Expositores claros e vitrines em vidro temperado", color: "#f2f1ed" },
+      { name: "Perfil Bronze & Aço", spec: "Puxadores lineares anodizados e pés metálicos", color: "#8c6f48" }
     ],
     specs: [
-      { label: "Ambiente", value: "Recepção & Espera" },
-      { label: "Ripado", value: "Usinado Piso-Teto" },
-      { label: "Elétrica", value: "Passa-fios & Interruptores" },
-      { label: "Uso", value: "Alto Tráfego Comercial" }
+      { label: "Segmento", value: "Lojas & Varejo" },
+      { label: "Exposição", value: "Vitrines + Painel Nichos" },
+      { label: "Base", value: "Pés Metálicos Niveladores" },
+      { label: "Armazenamento", value: "Gaveteiros + Estoque Interno" }
     ],
     credits: [
       ["Marcenaria & Execução", SITE_CONFIG.brand],
-      ["Tipologia", "Comercial · Clínica / Escritório"],
-      ["Acabamento Principal", "MDF Amadeirado Carvalho Claro"],
-      ["Diferencial", "Integração de iluminação, vidro e elétrica embutida"],
+      ["Tipologia", "Comercial · Mobiliário para Lojas"],
+      ["Acabamento Principal", "MDF Preto TX, Branco Fosco & Perfil Bronze"],
+      ["Diferencial", "Exposição estratégica de produtos com estoque integrado"],
       ["Ano", "2026"]
     ]
   }
 ];
 
-const CATEGORIES = ["Todos os Projetos", "Cozinhas", "Comercial", "Minimalista", "Sob Medida"];
+const CATEGORIES = ["Todos os Projetos", "Cozinhas", "Corporativo", "Comercial", "Minimalista", "Sob Medida"];
 
 /* ==========================================================================
    App State
