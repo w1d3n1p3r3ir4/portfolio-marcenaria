@@ -722,10 +722,10 @@ window.__CATALOG_WOODS__ = [
     "family": "Amadeirados",
     "swatchKey": "berneck_provence",
     "furnKey": "furn_berneck_provence",
-    "furnitureModel": "Sala de Banho & Estante com Nicho TV",
+    "furnitureModel": "Quarto Provençal & Painel Lambri",
     "furnImg": "assets/furniture/furn_berneck_provence.webp",
     "img": "assets/woods/berneck_provence.webp",
-    "concept": "Padrão Provence da Berneck (Textura Tatto), um amadeirado branco de veios delicados e toque suave que traz leveza, luminosidade e elegância clássica contemporânea. Ideal para estantes com nichos sob medida, salas de banho integradas, bancadas suspensas e penteadeiras em composição com espelhos e tons pastel."
+    "concept": "Padrão Provence da Berneck (Textura Tatto), um amadeirado branco de veios suaves e toque delicado que evoca leveza, aconchego e charme clássico. Ideal para painéis lambri de meia parede, quartos infantis e penteadeiras provençais em harmonia com papel de parede floral e piso amadeirado quente."
   },
   {
     "id": "berneck_roble-catedral",
