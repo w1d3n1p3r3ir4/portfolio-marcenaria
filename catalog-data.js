@@ -792,10 +792,10 @@ window.__CATALOG_WOODS__ = [
     "family": "Amadeirados",
     "swatchKey": "arauco_carvalho-americano",
     "furnKey": "furn_arauco_carvalho-americano",
-    "furnitureModel": "Aparador & Sala de Jantar",
+    "furnitureModel": "Cozinha com Ilha & Armários Minimalistas",
     "furnImg": "assets/furniture/furn_arauco_carvalho-americano.webp",
     "img": "assets/woods/arauco_carvalho-americano.webp",
-    "concept": "O padrão Carvalho Americano da Coleção Madeiras Arauco (Acabamento Trend) combina desenho equilibrado de fibras naturais com acabamento contemporâneo. Proporciona elegância e conforto tátil para projetos de aparador & sala de jantar, harmonizando facilmente com superfícies foscas e iluminação quente."
+    "concept": "Padrão Carvalho Americano da Arauco (Acabamento Trend), com tonalidade clara natural e veios suaves que ampliam e iluminam o ambiente. Ideal para cozinhas planejadas com ilha central, armários piso-teto sem puxadores aparentes e composições contemporâneas com pedra escura e tons pastel."
   },
   {
     "id": "arauco_carvalho-mel",
