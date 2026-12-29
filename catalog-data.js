@@ -736,10 +736,10 @@ window.__CATALOG_WOODS__ = [
     "family": "Amadeirados",
     "swatchKey": "berneck_roble-catedral",
     "furnKey": "furn_berneck_roble-catedral",
-    "furnitureModel": "Aparador & Sala de Jantar",
+    "furnitureModel": "Painel com Frisos & Living Contemporâneo",
     "furnImg": "assets/furniture/furn_berneck_roble-catedral.webp",
     "img": "assets/woods/berneck_roble-catedral.webp",
-    "concept": "Padrão Roble Catedral da Berneck em Textura Grann, caracterizado por equilíbrio caloroso de tons médios que entrega versatilidade e sofisticação atemporal. Seus veios naturais e toque tátil de alta fidelidade criam superfícies envolventes, ideais para aparador & sala de jantar em composição com pedras naturais, metais escuros ou cores neutras."
+    "concept": "Padrão Roble Catedral da Berneck (Textura Grann), inspirado no carvalho europeu com catedrais marcantes e tonalidade amadeirada média aconchegante. Ideal para painéis arquitetônicos com frisos escuros, paredes contínuas de living e ambientes autorais combinados com palhinha natural e iluminação quente."
   },
   {
     "id": "berneck_solanum",
