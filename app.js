@@ -29,11 +29,7 @@ const ASSET_MAP = window.__EMBEDDED_ASSETS__ || {
   p2_04: "assets/p2_04.jpg",
   p3_hero: "assets/p3_hero.jpg",
   p3_02: "assets/p3_02.jpg",
-  p3_03: "assets/p3_03.jpg",
-  p4_hero: "assets/p4_hero.jpg",
-  p4_02: "assets/p4_02.jpg",
-  p4_03: "assets/p4_03.jpg",
-  p4_04: "assets/p4_04.jpg"
+  p3_03: "assets/p3_03.jpg"
 };
 
 const PROJECTS = [
@@ -147,44 +143,6 @@ const PROJECTS = [
       ["Tipologia", "Comercial · Clínica / Escritório"],
       ["Acabamento Principal", "MDF Amadeirado Carvalho Claro"],
       ["Diferencial", "Integração de iluminação, vidro e elétrica embutida"],
-      ["Ano", "2026"]
-    ]
-  },
-  {
-    id: "balcao-gourmet-chanfrado",
-    index: "04",
-    title: "Balcão Gourmet",
-    subtitle: "Branco Fosco & Módulo Chanfrado",
-    category: "Sob Medida",
-    tags: ["Cozinhas", "Sob Medida", "Minimalista"],
-    year: "2026",
-    client: "Residência Privada",
-    scope: "Balcão Sob Cooktop, 3 Gavetas & Canto Chanfrado",
-    hero: ASSET_MAP.p4_hero,
-    summary:
-      "Solução inteligente sob medida para otimizar a área de preparo e a circulação lateral da cozinha. O balcão suspenso em MDF branco fosco acompanha o recorte chanfrado da bancada de granito preto, incorporando portas de abertura limpa e um bloco central de três gavetas com puxadores em cava.",
-    gallery: [
-      { src: ASSET_MAP.p4_hero, caption: "Vista frontal completa do balcão suspenso sob o cooktop" },
-      { src: ASSET_MAP.p4_02, caption: "Detalhe do bloco de 3 gavetas com cava linear" },
-      { src: ASSET_MAP.p4_03, caption: "Acabamento chanfrado na extremidade para fluidez de passagem" },
-      { src: ASSET_MAP.p4_04, caption: "Alinhamento entre bancada de granito, cooktop e marcenaria" }
-    ],
-    materials: [
-      { name: "Branco Fosco", spec: "MDF 18mm · Acabamento limpo e atemporal", color: "#edece7" },
-      { name: "Granito Preto", spec: "Contraste alto com o gabinete suspenso", color: "#141517" },
-      { name: "Cava Linear", spec: "Perfil oculto usinado na própria porta", color: "#d5d3cd" }
-    ],
-    specs: [
-      { label: "Fixação", value: "Balcão Suspenso" },
-      { label: "Geometria", value: "Extremidade Chanfrada" },
-      { label: "Modulação", value: "4 Portas + 3 Gavetas" },
-      { label: "Puxadores", value: "Cava 45° Integrada" }
-    ],
-    credits: [
-      ["Marcenaria & Execução", SITE_CONFIG.brand],
-      ["Tipologia", "Residencial · Balcão Gourmet"],
-      ["Acabamento Frontal", "MDF Branco Fosco"],
-      ["Diferencial", "Módulo chanfrado acompanhando a pedra existente"],
       ["Ano", "2026"]
     ]
   }
