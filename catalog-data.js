@@ -708,10 +708,10 @@ window.__CATALOG_WOODS__ = [
     "family": "Amadeirados",
     "swatchKey": "berneck_peroba",
     "furnKey": "furn_berneck_peroba",
-    "furnitureModel": "Recepção & Balcão Comercial",
+    "furnitureModel": "Sala de Jantar & Cristaleira Iluminada",
     "furnImg": "assets/furniture/furn_berneck_peroba.webp",
     "img": "assets/woods/berneck_peroba.webp",
-    "concept": "Padrão Peroba da Berneck em Textura Tatto, caracterizado por equilíbrio caloroso de tons médios que entrega versatilidade e sofisticação atemporal. Seus veios naturais e toque tátil de alta fidelidade criam superfícies envolventes, ideais para recepção & balcão comercial em composição com pedras naturais, metais escuros ou cores neutras."
+    "concept": "Padrão Peroba da Berneck (Textura Tatto), resgatando o calor e o desenho autêntico da madeira brasileira com acabamento tátil refinado. Ideal para revestimento interno de cristaleiras iluminadas, painéis de parede e salas de jantar clássicas contemporâneas combinadas com laca branca, vidro e palhinha."
   },
   {
     "id": "berneck_provence",
