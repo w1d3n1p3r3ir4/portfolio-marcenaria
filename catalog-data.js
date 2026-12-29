@@ -820,10 +820,10 @@ window.__CATALOG_WOODS__ = [
     "family": "Amadeirados",
     "swatchKey": "arauco_castanheira-natural",
     "furnKey": "furn_arauco_castanheira-natural",
-    "furnitureModel": "Cozinha Planejada com Ilha",
+    "furnitureModel": "Cozinha Planejada & Nicho com LED",
     "furnImg": "assets/furniture/furn_arauco_castanheira-natural.webp",
     "img": "assets/woods/arauco_castanheira-natural.webp",
-    "concept": "O padrão Castanheira Natural da Coleção Madeiras Arauco (Acabamento Matt) combina desenho equilibrado de fibras naturais com acabamento contemporâneo. Proporciona elegância e conforto tátil para projetos de cozinha planejada com ilha, harmonizando facilmente com superfícies foscas e iluminação quente."
+    "concept": "Padrão Castanheira Natural da Arauco (Acabamento Matt), com tonalidade amadeirada clara de fundo suave e veios orgânicos bem desenhados. Ideal para cozinhas planejadas suspensas com puxadores em cava, gaveteiros lineares e nichos superiores com iluminação LED quente em harmonia com pedras claras e cerâmicas artesanais."
   },
   {
     "id": "arauco_cumaru",
