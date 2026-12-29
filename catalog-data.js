@@ -806,10 +806,10 @@ window.__CATALOG_WOODS__ = [
     "family": "Amadeirados",
     "swatchKey": "arauco_carvalho-mel",
     "furnKey": "furn_arauco_carvalho-mel",
-    "furnitureModel": "Gabinete de Banheiro & Bancada",
+    "furnitureModel": "Cozinha Gourmet com Ilha & Nicho",
     "furnImg": "assets/furniture/furn_arauco_carvalho-mel.webp",
     "img": "assets/woods/arauco_carvalho-mel.webp",
-    "concept": "O padrão Carvalho Mel da Coleção Madeiras Arauco (Acabamento Bold) combina desenho equilibrado de fibras naturais com acabamento contemporâneo. Proporciona elegância e conforto tátil para projetos de gabinete de banheiro & bancada, harmonizando facilmente com superfícies foscas e iluminação quente."
+    "concept": "Padrão Carvalho Mel da Arauco (Acabamento Bold), com tonalidade dourada aconchegante e veios naturais que trazem luminosidade e calor ao espaço. Ideal para bancadas e ilhas gourmet, nichos abertos entre armários altos e cozinhas integradas em contraste elegante com frentes off-white e inox."
   },
   {
     "id": "arauco_castanheira-natural",
