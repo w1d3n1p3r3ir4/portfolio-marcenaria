@@ -37,7 +37,7 @@
   <!-- Header persistente -->
   <header id="site-header" class="site-header">
     <div class="header-left">
-      <button id="brand-btn" class="brand-btn" type="button" aria-label="Voltar para todos os projetos">
+      <button id="brand-btn" class="brand-btn" type="button" aria-label="Voltar para o catálogo">
         <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
           <polygon points="16,2 29,9.5 29,22.5 16,30 3,22.5 3,9.5" stroke="currentColor" stroke-width="1.3" />
           <line x1="16" y1="2" x2="16" y2="30" stroke="currentColor" stroke-width="0.9" opacity="0.5" />
@@ -47,11 +47,11 @@
 
       <!-- Botão Voltar (visível no modo Case Editorial) -->
       <button id="back-to-work-btn" class="header-pill hidden" type="button">
-        <span aria-hidden="true">←</span> Todos os Projetos
+        <span aria-hidden="true">←</span> Voltar
       </button>
 
       <!-- Dropdown Filtro (visível no modo Galeria) -->
-      <div id="filter-wrap" class="filter-wrap">
+      <div id="filter-wrap" class="filter-wrap hidden">
         <button id="filter-toggle" class="header-pill" type="button" aria-expanded="false" aria-controls="filter-menu">
           <span class="filter-kicker">FILTRAR</span>
           <span id="filter-current" class="filter-current">Todos os Projetos</span>
@@ -66,7 +66,7 @@
         <span>Catálogo</span>
       </button>
       <button id="view-toggle-btn" class="header-pill" type="button">
-        <span id="view-toggle-text">Carrossel 3D</span>
+        <span id="view-toggle-text">Projetos</span>
       </button>
       <button id="menu-toggle-btn" class="menu-btn" type="button" aria-expanded="false" aria-controls="fullscreen-menu" aria-label="Abrir menu principal">
         <span class="menu-btn__label">Menu</span>
@@ -80,19 +80,6 @@
 
   <!-- Conteúdo Principal -->
   <main id="app-main" class="app-main" tabindex="-1">
-    <!-- VIEW 1: GALERIA ESCURA 3D (estilo Resn) -->
-    <section id="view-grid" class="view-section" aria-label="Galeria de projetos">
-      <div class="gallery-intro">
-        <p class="eyebrow">MARCENARIA SOB MEDIDA &amp; DESIGN DE INTERIORES</p>
-        <h1 class="gallery-title">
-          <span id="gallery-heading">Projetos Selecionados</span>
-          <sup id="gallery-count" class="gallery-count mono">07</sup>
-        </h1>
-      </div>
-
-      <div id="projects-grid" class="projects-grid"></div>
-    </section>
-
     <!-- VIEW 2: CARROSSEL 3D HORIZONTAL (estilo Resn #!/work/) -->
     <section id="view-carousel" class="view-section hidden" aria-label="Carrossel 3D de projetos">
       <div class="carousel-stage">
@@ -101,7 +88,7 @@
       <div class="carousel-hud">
         <button id="carousel-prev" class="carousel-arrow" type="button" aria-label="Projeto anterior">←</button>
         <div class="carousel-info">
-          <span id="carousel-index" class="mono carousel-index">01 / 07</span>
+          <span id="carousel-index" class="mono carousel-index">01 / 01</span>
           <h2 id="carousel-title" class="carousel-title"></h2>
           <p id="carousel-sub" class="carousel-sub"></p>
           <button id="carousel-open-btn" class="btn-outline-light" type="button">Explorar Case →</button>
@@ -144,20 +131,16 @@
   <div id="fullscreen-menu" class="fullscreen-menu hidden" role="dialog" aria-modal="true" aria-label="Menu principal">
     <canvas id="crystal-canvas" class="crystal-canvas" aria-hidden="true"></canvas>
     <nav class="fullscreen-menu__nav">
-      <button class="fs-link" data-nav="work" type="button">
+      <button class="fs-link" data-nav="catalog" type="button">
         <span class="fs-link__num mono">01</span>
-        <span class="fs-link__text">Projetos</span>
+        <span class="fs-link__text">Catálogo de Madeiras</span>
       </button>
       <button class="fs-link" data-nav="carousel" type="button">
         <span class="fs-link__num mono">02</span>
-        <span class="fs-link__text">Carrossel 3D</span>
-      </button>
-      <button class="fs-link" data-nav="catalog" type="button">
-        <span class="fs-link__num mono">03</span>
-        <span class="fs-link__text">Catálogo de Madeiras</span>
+        <span class="fs-link__text">Projetos</span>
       </button>
       <button class="fs-link" data-nav="about" type="button">
-        <span class="fs-link__num mono">04</span>
+        <span class="fs-link__num mono">03</span>
         <span class="fs-link__text">Sobre &amp; Contato</span>
       </button>
     </nav>
@@ -170,7 +153,7 @@
   <!-- Botão Flutuante WhatsApp -->
   <div class="whatsapp-float-wrap">
     <span class="whatsapp-float__badge" aria-hidden="true">Faça seu Orçamento</span>
-    <a id="whatsapp-float" class="whatsapp-float__circle" href="https://wa.me/5588988795704" target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp" data-cursor="WPP">
+    <a id="whatsapp-float" class="whatsapp-float__circle" href="https://wa.me/5588988795704?text=%23Instagram%23" target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp" data-cursor="WPP">
       <svg viewBox="0 0 32 32" width="24" height="24" fill="currentColor" aria-hidden="true">
         <path d="M16.01 3.2c-7.07 0-12.8 5.73-12.8 12.8 0 2.26.59 4.46 1.71 6.4L3.1 28.9l6.67-1.75a12.75 12.75 0 0 0 6.24 1.62h.01c7.06 0 12.8-5.74 12.8-12.8 0-3.42-1.33-6.64-3.75-9.05A12.72 12.72 0 0 0 16.01 3.2zm0 23.4h-.01a10.6 10.6 0 0 1-5.41-1.48l-.39-.23-3.96 1.04 1.06-3.86-.25-.4a10.57 10.57 0 0 1-1.63-5.67c0-5.85 4.76-10.61 10.61-10.61 2.83 0 5.5 1.1 7.5 3.11a10.54 10.54 0 0 1 3.11 7.5c0 5.85-4.77 10.6-10.63 10.6zm5.82-7.95c-.32-.16-1.89-.93-2.18-1.04-.29-.11-.5-.16-.72.16-.21.32-.82 1.04-1.01 1.25-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.59-1.9-1.78-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.72-1.73-.98-2.37-.26-.62-.52-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.12 1.09-1.12 2.66s1.14 3.09 1.3 3.3c.16.21 2.25 3.44 5.46 4.82.76.33 1.36.53 1.82.67.77.24 1.46.21 2.01.13.61-.09 1.89-.77 2.15-1.52.27-.75.27-1.39.19-1.52-.08-.13-.29-.21-.61-.37z"/>
       </svg>

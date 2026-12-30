@@ -10,7 +10,7 @@ const SITE_CONFIG = {
   email: "contato@wmmarcenaria.com.br",
   whatsapp: "(88) 98879-5704",
   whatsappNumber: "5588988795704", // Somente números com DDI (55) + DDD + número
-  whatsappMessage: "Olá! Vim pelo portfólio da WM Marcenaria e gostaria de solicitar um orçamento de móveis sob medida.",
+  whatsappMessage: "#Instagram#",
   instagram: "@wmmarcenaria",
   bioLead:
     "Transformamos espaços residenciais e comerciais através de marcenaria arquitetônica de precisão, materiais selecionados e acabamento impecável.",
@@ -19,114 +19,16 @@ const SITE_CONFIG = {
 };
 
 const ASSET_MAP = window.__EMBEDDED_ASSETS__ || {
-  p1_hero: "assets/p1_hero.jpg",
-  p1_02: "assets/p1_02.jpg",
-  p1_03: "assets/p1_03.jpg",
-  p1_04: "assets/p1_04.jpg",
-  p2_hero: "assets/p2_hero.jpg",
-  p2_02: "assets/p2_02.jpg",
-  p2_03: "assets/p2_03.jpg",
-  p2_04: "assets/p2_04.jpg",
-  p3_hero: "assets/p3_hero.jpg",
-  p3_02: "assets/p3_02.jpg",
-  p3_03: "assets/p3_03.jpg",
-  p5_hero: "assets/p5_hero.jpg",
-  p5_02: "assets/p5_02.jpg",
-  p5_03: "assets/p5_03.jpg",
-  p5_04: "assets/p5_04.jpg",
-  p6_hero: "assets/p6_hero.jpg",
-  p6_02: "assets/p6_02.jpg",
-  p6_03: "assets/p6_03.jpg",
-  p6_04: "assets/p6_04.jpg",
   p7_hero: "assets/p7_hero.jpg",
   p7_02: "assets/p7_02.jpg",
   p7_03: "assets/p7_03.jpg",
-  p7_04: "assets/p7_04.jpg",
-  p8_hero: "assets/p8_hero.jpg",
-  p8_02: "assets/p8_02.jpg",
-  p8_03: "assets/p8_03.jpg"
+  p7_04: "assets/p7_04.jpg"
 };
 
 const PROJECTS = [
   {
-    id: "cozinha-ilha-torre-ripada",
-    index: "01",
-    title: "Cozinha Ilha & Ripado",
-    subtitle: "Fendi Acetinado, Torre Ripada & Ilha em Pedra",
-    category: "Cozinhas",
-    tags: ["Cozinhas", "Minimalista", "Sob Medida"],
-    year: "2026",
-    client: "Residência Alto Padrão",
-    scope: "Ilha Gourmet, Torre Quente Ripada & Armários com LED",
-    hero: ASSET_MAP.p5_hero,
-    summary:
-      "Cozinha contemporânea de alto padrão que combina frentes superiores lisas em MDF fendi acetinado com fita de LED quente embutida, torre quente totalmente revestida em ripado vertical sob medida integrando micro-ondas e geladeira, e marcenaria da ilha central com gavetões em cava 45° sob bancada cascata em pedra natural.",
-    gallery: [
-      { src: ASSET_MAP.p5_hero, caption: "Vista geral da ilha em cascata, pendente dourado e torre quente ripada piso-teto" },
-      { src: ASSET_MAP.p5_02, caption: "Armários aéreos minimalistas com iluminação LED contínua e coluna ripada" },
-      { src: ASSET_MAP.p5_03, caption: "Marcenaria interna da ilha com gavetões profundos em cava 45° e cooktop" },
-      { src: ASSET_MAP.p5_04, caption: "Detalhe do alinhamento milimétrico das gavetas junto à cascata em pedra" }
-    ],
-    materials: [
-      { name: "Fendi Acetinado", spec: "MDF 18mm · Armários aéreos e torre ripada", color: "#b6ada4" },
-      { name: "Off-White Fosco", spec: "MDF 18mm · Gaveteiros da ilha com cava 45°", color: "#ebe7df" },
-      { name: "Pedra Natural Polida", spec: "Ilha central em cascata e bancada da pia", color: "#c9bba7" }
-    ],
-    specs: [
-      { label: "Destaque", value: "Torre Quente Ripada" },
-      { label: "Iluminação", value: "Perfil LED Linear 3000K" },
-      { label: "Puxadores", value: "Cava Usinada 45° Oculta" },
-      { label: "Ilha Central", value: "Gavetões + Porta-Condimentos" }
-    ],
-    credits: [
-      ["Marcenaria & Execução", SITE_CONFIG.brand],
-      ["Tipologia", "Residencial · Cozinha com Ilha"],
-      ["Acabamento Principal", "MDF Fendi Ripado & Off-White Fosco"],
-      ["Diferencial", "Volumetria ripada piso-teto e iluminação LED integrada"],
-      ["Ano", "2026"]
-    ]
-  },
-  {
-    id: "escritorio-executivo-pedra",
-    index: "02",
-    title: "Escritório Executivo",
-    subtitle: "MDF Amadeirado, Padrão Pedra & Metal Dourado",
-    category: "Corporativo",
-    tags: ["Corporativo", "Comercial", "Sob Medida"],
-    year: "2026",
-    client: "Sede Corporativa",
-    scope: "Mesa Diretiva Diagonal, Sala de Reunião & Estantes Aéreas",
-    hero: ASSET_MAP.p6_hero,
-    summary:
-      "Projeto autoral para diretoria e sala de reuniões unindo a nobreza do MDF amadeirado claro à expressividade do MDF padrão pedra marmorizada cinza. A mesa executiva exibe painel frontal geométrico com faixas diagonais intercaladas, acompanhada de mesa de reunião com faixa central em pedra, credenza sob medida e estantes suspensas em serralheria dourada.",
-    gallery: [
-      { src: ASSET_MAP.p6_hero, caption: "Mesa diretiva com painel geométrico diagonal em madeira e padrão pedra" },
-      { src: ASSET_MAP.p6_02, caption: "Mesa de reunião bipartida com faixa central em pedra e estante dourada iluminada" },
-      { src: ASSET_MAP.p6_03, caption: "Credenza lateral com portas em MDF padrão pedra rústica de veios marcantes" },
-      { src: ASSET_MAP.p6_04, caption: "Detalhe do tampo engrossado amadeirado e encontro preciso com as frentes em pedra" }
-    ],
-    materials: [
-      { name: "Carvalho Natural", spec: "MDF 18/36mm engrossado · Tampos e ripas", color: "#d4b898" },
-      { name: "Pedra Cinza Rústica", spec: "MDF melamínico · Portas e faixas decorativas", color: "#7f8481" },
-      { name: "Serralheria Dourada", spec: "Estrutura metálica aérea com pintura automotiva", color: "#bfa054" }
-    ],
-    specs: [
-      { label: "Ambiente", value: "Diretoria & Reuniões" },
-      { label: "Design Frontal", value: "Composição Diagonal" },
-      { label: "Tampos", value: "Engrossados 36mm" },
-      { label: "Serralheria", value: "Estante Suspensa Dourada" }
-    ],
-    credits: [
-      ["Marcenaria & Execução", SITE_CONFIG.brand],
-      ["Tipologia", "Corporativo · Diretoria & Sala de Reunião"],
-      ["Acabamento Principal", "MDF Carvalho Claro + MDF Padrão Pedra"],
-      ["Diferencial", "Paginação geométrica sob medida e integração com serralheria"],
-      ["Ano", "2026"]
-    ]
-  },
-  {
     id: "mobiliario-industrial-corporativo",
-    index: "03",
+    index: "01",
     title: "Linha Industrial",
     subtitle: "Serralheria Grafite & Marcenaria Corporativa",
     category: "Corporativo",
@@ -161,156 +63,6 @@ const PROJECTS = [
       ["Diferencial", "Alta durabilidade estrutural e encaixe milimétrico madeira-metal"],
       ["Ano", "2026"]
     ]
-  },
-  {
-    id: "recepcao-paineis-ripados",
-    index: "04",
-    title: "Recepção Ripada",
-    subtitle: "Painéis Amadeirados & Balcão Comercial",
-    category: "Comercial",
-    tags: ["Comercial", "Corporativo", "Sob Medida"],
-    year: "2026",
-    client: "Clínica & Espaço Corporativo",
-    scope: "Balcão de Recepção, Painéis Ripados & Painel de TV",
-    hero: ASSET_MAP.p3_hero,
-    summary:
-      "Ambientação comercial acolhedora projetada para elevar a primeira impressão do cliente. O projeto combina painéis ripados verticais em amadeirado carvalho claro do piso ao teto, testeira ripada com arandela sobre o vidro da sala de espera, balcão de atendimento com nicho embutido e painel de TV com fiação oculta.",
-    gallery: [
-      { src: ASSET_MAP.p3_hero, caption: "Painel ripado piso-teto integrado ao balcão de recepção" },
-      { src: ASSET_MAP.p3_02, caption: "Testeira ripada com iluminação quente sobre a vitrine de vidro" },
-      { src: ASSET_MAP.p3_03, caption: "Painel de TV amadeirado com ripado lateral e passa-fios" }
-    ],
-    materials: [
-      { name: "Carvalho Claro", spec: "MDF amadeirado · Ripas sob medida", color: "#c9ad8d" },
-      { name: "Areia Suave", spec: "Balcão de recepção com nicho embutido", color: "#d7d0c2" },
-      { name: "Luz Quente 3000K", spec: "Integração de arandelas e pendente", color: "#f3d5a5" }
-    ],
-    specs: [
-      { label: "Ambiente", value: "Recepção & Espera" },
-      { label: "Ripado", value: "Usinado Piso-Teto" },
-      { label: "Elétrica", value: "Passa-fios & Interruptores" },
-      { label: "Uso", value: "Alto Tráfego Comercial" }
-    ],
-    credits: [
-      ["Marcenaria & Execução", SITE_CONFIG.brand],
-      ["Tipologia", "Comercial · Clínica / Escritório"],
-      ["Acabamento Principal", "MDF Amadeirado Carvalho Claro"],
-      ["Diferencial", "Integração de iluminação, vidro e elétrica embutida"],
-      ["Ano", "2026"]
-    ]
-  },
-  {
-    id: "cozinha-contraste-bronze",
-    index: "05",
-    title: "Cozinha Contraste",
-    subtitle: "MDF Branco Acetinado & Perfil Bronze",
-    category: "Cozinhas",
-    tags: ["Cozinhas", "Sob Medida"],
-    year: "2026",
-    client: "Residência Privada",
-    scope: "Cozinha em U, Portas de Correr, Gaveteiros & Gabinete",
-    hero: ASSET_MAP.p1_hero,
-    summary:
-      "Projeto de marcenaria sob medida em layout em U, desenhado para dialogar com a bancada em granito preto e o revestimento marmorizado. As frentes em MDF branco acetinado são emolduradas por perfis metálicos escuros em tom bronze, unindo contraste arquitetônico, portas de correr que economizam circulação e organização interna otimizada.",
-    gallery: [
-      { src: ASSET_MAP.p1_hero, caption: "Integração de canto entre cooktop, pia e armário inferior" },
-      { src: ASSET_MAP.p1_02, caption: "Portas de correr em perfil escuro e gaveteiro de canto" },
-      { src: ASSET_MAP.p1_03, caption: "Alinhamento contínuo sob bancada de granito preto" },
-      { src: ASSET_MAP.p1_04, caption: "Detalhe interno do gabinete com prateleira e dobradiças" }
-    ],
-    materials: [
-      { name: "Branco Acetinado", spec: "MDF 18mm · Fosco de alta resistência", color: "#f1efe9" },
-      { name: "Perfil Bronze Escuro", spec: "Alumínio anodizado · Puxador integrado", color: "#2d2621" },
-      { name: "Granito Preto", spec: "Bancada existente integrada à marcenaria", color: "#151618" }
-    ],
-    specs: [
-      { label: "Layout", value: "Cozinha em U / L" },
-      { label: "Sistema de Portas", value: "Correr + Giro" },
-      { label: "Ferragens", value: "Amortecimento Soft-Close" },
-      { label: "Estrutura", value: "MDF 18mm Naval / Ultra" }
-    ],
-    credits: [
-      ["Marcenaria & Execução", SITE_CONFIG.brand],
-      ["Tipologia", "Residencial · Cozinha Planejada"],
-      ["Acabamento Frontal", "MDF Branco com Perfil Metálico Bronze"],
-      ["Diferencial", "Aproveitamento total de canto e portas deslizantes"],
-      ["Ano", "2026"]
-    ]
-  },
-  {
-    id: "cozinha-areia-minimalista",
-    index: "06",
-    title: "Cozinha Areia",
-    subtitle: "Fendi Fosco & Cava Usinada 45°",
-    category: "Minimalista",
-    tags: ["Cozinhas", "Minimalista", "Sob Medida"],
-    year: "2026",
-    client: "Apartamento Residencial",
-    scope: "Gabinete em L, Gaveteiro 45° & Divisão Interna",
-    hero: ASSET_MAP.p2_hero,
-    summary:
-      "Leveza visual e linhas puras definem esta cozinha em L. Executada em MDF tom areia/fendi acetinado sem puxadores aparentes — utilizando cava usinada a 45° — a marcenaria cria uma superfície monolítica contínua sob a bancada em quartzo branco, com interior todo em branco para máxima amplitude e limpeza.",
-    gallery: [
-      { src: ASSET_MAP.p2_hero, caption: "Perspectiva completa da cozinha em L integrada à geladeira" },
-      { src: ASSET_MAP.p2_02, caption: "Frente contínua sem puxadores aparentes sob a cuba" },
-      { src: ASSET_MAP.p2_03, caption: "Detalhe do gaveteiro com cava usinada a 45°" },
-      { src: ASSET_MAP.p2_04, caption: "Interior modular em MDF branco com prateleiras duplas" }
-    ],
-    materials: [
-      { name: "Areia / Fendi Fosco", spec: "MDF 18mm · Toque aveludado", color: "#b7a99a" },
-      { name: "Branco Interno", spec: "MDF 15/18mm · Alta luminosidade interna", color: "#f6f5f0" },
-      { name: "Quartzo Branco", spec: "Bancada clara com frontão reto", color: "#e9e6de" }
-    ],
-    specs: [
-      { label: "Puxadores", value: "Cava Usinada 45°" },
-      { label: "Modulação", value: "4 Portas + 3 Gavetas" },
-      { label: "Corrediças", value: "Telescópicas Reforçadas" },
-      { label: "Estética", value: "Monolítica Minimalista" }
-    ],
-    credits: [
-      ["Marcenaria & Execução", SITE_CONFIG.brand],
-      ["Tipologia", "Residencial · Cozinha Minimalista"],
-      ["Acabamento Frontal", "MDF Areia / Fendi Fosco"],
-      ["Diferencial", "Abertura em cava 45° e alinhamento milimétrico"],
-      ["Ano", "2026"]
-    ]
-  },
-  {
-    id: "lojas-vitrines-comerciais",
-    index: "07",
-    title: "Lojas & Vitrines",
-    subtitle: "Balcões Expositores, Estantes Colmeia & Caixa",
-    category: "Comercial",
-    tags: ["Comercial", "Sob Medida"],
-    year: "2026",
-    client: "Varejo & Lojas Especializadas",
-    scope: "Balcões de Atendimento, Vitrines em Vidro & Painéis Expositores",
-    hero: ASSET_MAP.p8_hero,
-    summary:
-      "Soluções completas de marcenaria comercial para lojas de varejo, projetadas para destacar produtos, organizar estoque e agilizar o atendimento. Reúne balcões modulares em MDF preto com puxadores perfil bronze e estrutura metálica elevada, painéis expositores brancos com nichos iluminados, estantes colmeia piso-teto, vitrines em vidro temperado e balcão-caixa ergonômico.",
-    gallery: [
-      { src: ASSET_MAP.p8_hero, caption: "Balcão triplo em MDF preto com perfil bronze e painel expositor branco" },
-      { src: ASSET_MAP.p8_02, caption: "Estante colmeia piso-teto e balcões vitrine com tampos em vidro temperado" },
-      { src: ASSET_MAP.p8_03, caption: "Balcão de atendimento e checkout em estrutura metálica preta e MDF branco" }
-    ],
-    materials: [
-      { name: "Preto TX Fosco", spec: "MDF 18mm · Alta resistência a risco para varejo", color: "#191a1d" },
-      { name: "Branco TX & Vidro", spec: "Expositores claros e vitrines em vidro temperado", color: "#f2f1ed" },
-      { name: "Perfil Bronze & Aço", spec: "Puxadores lineares anodizados e pés metálicos", color: "#8c6f48" }
-    ],
-    specs: [
-      { label: "Segmento", value: "Lojas & Varejo" },
-      { label: "Exposição", value: "Vitrines + Painel Nichos" },
-      { label: "Base", value: "Pés Metálicos Niveladores" },
-      { label: "Armazenamento", value: "Gaveteiros + Estoque Interno" }
-    ],
-    credits: [
-      ["Marcenaria & Execução", SITE_CONFIG.brand],
-      ["Tipologia", "Comercial · Mobiliário para Lojas"],
-      ["Acabamento Principal", "MDF Preto TX, Branco Fosco & Perfil Bronze"],
-      ["Diferencial", "Exposição estratégica de produtos com estoque integrado"],
-      ["Ano", "2026"]
-    ]
   }
 ];
 
@@ -320,7 +72,7 @@ const CATEGORIES = ["Todos os Projetos", "Cozinhas", "Corporativo", "Comercial",
    App State
    ========================================================================== */
 const state = {
-  view: "grid", // 'grid' | 'carousel' | 'case' | 'about'
+  view: "catalog", // 'catalog' | 'carousel' | 'case' | 'about'
   filter: "Todos os Projetos",
   carouselIndex: 0,
   activeProjectId: null,
@@ -741,7 +493,6 @@ function renderFilters() {
       els.filterWrap.classList.remove("is-open");
       els.filterToggle.setAttribute("aria-expanded", "false");
       renderFilters();
-      renderGrid();
       renderCarousel();
     });
   });
@@ -1206,7 +957,7 @@ function renderAbout() {
         <div>
           <p class="about-lead">${SITE_CONFIG.bioLead}</p>
           <p class="about-body">${SITE_CONFIG.bioBody}</p>
-          <button class="btn-outline-light" type="button" id="about-back-work">← Ver Todos os Projetos</button>
+          <button class="btn-outline-light" type="button" id="about-back-work">← Ver Catálogo</button>
         </div>
         <div class="contact-card">
           <div class="contact-row">
@@ -1234,7 +985,7 @@ function renderAbout() {
     </div>
   `;
 
-  $("#about-back-work", els.viewAbout).addEventListener("click", () => navigate("#!/work/all"));
+  $("#about-back-work", els.viewAbout).addEventListener("click", () => navigate("#!/catalog"));
 }
 
 function getWhatsAppUrl(customMsg) {
@@ -1243,17 +994,10 @@ function getWhatsAppUrl(customMsg) {
   return `https://wa.me/${num}?text=${encodeURIComponent(text)}`;
 }
 
-function updateWhatsAppLink(customMsg) {
+function updateWhatsAppLink() {
   const btn = $("#whatsapp-float");
   if (!btn) return;
-  let msg = customMsg || SITE_CONFIG.whatsappMessage;
-  if (!customMsg && state.view === "case" && state.activeProjectId) {
-    const p = PROJECTS.find((item) => item.id === state.activeProjectId);
-    if (p) msg = `Olá! Vi o projeto "${p.title}" no portfólio e gostaria de solicitar um orçamento similar.`;
-  } else if (!customMsg && state.view === "catalog") {
-    msg = "Olá! Estava vendo o catálogo de madeiras no site e gostaria de solicitar um orçamento sob medida.";
-  }
-  btn.href = getWhatsAppUrl(msg);
+  btn.href = getWhatsAppUrl(); // https://wa.me/5588988795704?text=%23Instagram%23
 }
 
 /* ==========================================================================
@@ -1323,7 +1067,7 @@ function closeLightbox() {
 }
 
 /* ==========================================================================
-   SPA Hashbang Routing (#!/work/all, #!/work/, #!/project/<id>, #!/catalog, #!/about)
+   SPA Hashbang Routing (#!/catalog padrão, #!/work/, #!/project/<id>, #!/catalog, #!/about)
    ========================================================================== */
 function setMenuOpen(open) {
   state.menuOpen = open;
@@ -1342,10 +1086,9 @@ function navigate(hash) {
 }
 
 function applyRoute() {
-  const hash = window.location.hash || "#!/work/all";
+  const hash = window.location.hash || "#!/catalog";
   setMenuOpen(false);
 
-  els.viewGrid.classList.add("hidden");
   els.viewCarousel.classList.add("hidden");
   els.viewCase.classList.add("hidden");
   els.viewCatalog.classList.add("hidden");
@@ -1362,13 +1105,14 @@ function applyRoute() {
     els.backBtn.classList.remove("hidden");
     renderCaseStudy(slug);
     els.viewCase.classList.remove("hidden");
-  } else if (hash === "#!/catalog") {
+  } else if (hash === "#!/catalog" || !["#!/work/", "#!/carousel", "#!/about"].includes(hash)) {
     state.view = "catalog";
     document.body.classList.remove("mode-light");
     document.body.classList.add("mode-dark");
     els.filterWrap.classList.add("hidden");
-    els.viewToggleBtn.classList.add("hidden");
-    els.backBtn.classList.remove("hidden");
+    els.viewToggleBtn.classList.remove("hidden");
+    els.viewToggleText.textContent = "Projetos";
+    els.backBtn.classList.add("hidden");
     els.catalogNavBtn.classList.add("is-active");
     renderCatalog();
     els.viewCatalog.classList.remove("hidden");
@@ -1376,9 +1120,9 @@ function applyRoute() {
     state.view = "carousel";
     document.body.classList.remove("mode-light");
     document.body.classList.add("mode-dark");
-    els.filterWrap.classList.remove("hidden");
+    els.filterWrap.classList.add("hidden");
     els.viewToggleBtn.classList.remove("hidden");
-    els.viewToggleText.textContent = "Ver Grade";
+    els.viewToggleText.textContent = "Ver Catálogo";
     els.backBtn.classList.add("hidden");
     renderCarousel();
     els.viewCarousel.classList.remove("hidden");
@@ -1391,16 +1135,6 @@ function applyRoute() {
     els.backBtn.classList.remove("hidden");
     renderAbout();
     els.viewAbout.classList.remove("hidden");
-  } else {
-    state.view = "grid";
-    document.body.classList.remove("mode-light");
-    document.body.classList.add("mode-dark");
-    els.filterWrap.classList.remove("hidden");
-    els.viewToggleBtn.classList.remove("hidden");
-    els.viewToggleText.textContent = "Carrossel 3D";
-    els.backBtn.classList.add("hidden");
-    renderGrid();
-    els.viewGrid.classList.remove("hidden");
   }
 
   window.scrollTo({ top: 0, behavior: "instant" });
@@ -1419,10 +1153,10 @@ function updateScrollProgress() {
    Events & Bootstrap
    ========================================================================== */
 function bindEvents() {
-  els.brandBtn.addEventListener("click", () => navigate("#!/work/all"));
-  els.backBtn.addEventListener("click", () => navigate("#!/work/all"));
+  els.brandBtn.addEventListener("click", () => navigate("#!/catalog"));
+  els.backBtn.addEventListener("click", () => navigate(state.view === "case" ? "#!/work/" : "#!/catalog"));
   els.catalogNavBtn.addEventListener("click", () => {
-    navigate(state.view === "catalog" ? "#!/work/all" : "#!/catalog");
+    navigate("#!/catalog");
   });
 
   els.filterToggle.addEventListener("click", () => {
@@ -1438,7 +1172,7 @@ function bindEvents() {
   });
 
   els.viewToggleBtn.addEventListener("click", () => {
-    navigate(state.view === "carousel" ? "#!/work/all" : "#!/work/");
+    navigate(state.view === "carousel" ? "#!/catalog" : "#!/work/");
   });
 
   els.menuToggleBtn.addEventListener("click", () => setMenuOpen(!state.menuOpen));
@@ -1446,7 +1180,6 @@ function bindEvents() {
   $$(".fs-link", els.fullscreenMenu).forEach((btn) => {
     btn.addEventListener("click", () => {
       const target = btn.dataset.nav;
-      if (target === "work") navigate("#!/work/all");
       if (target === "carousel") navigate("#!/work/");
       if (target === "catalog") navigate("#!/catalog");
       if (target === "about") navigate("#!/about");
