@@ -23,6 +23,18 @@ const ASSET_MAP = window.__EMBEDDED_ASSETS__ || {
   p7_02: "assets/p7_02.jpg",
   p7_03: "assets/p7_03.jpg",
   p7_04: "assets/p7_04.jpg",
+  p7_r01: "assets/p7_r01.jpg",
+  p7_r02: "assets/p7_r02.jpg",
+  p7_r03: "assets/p7_r03.jpg",
+  p7_r04: "assets/p7_r04.jpg",
+  p7_r05: "assets/p7_r05.jpg",
+  p7_r06: "assets/p7_r06.jpg",
+  p7_r07: "assets/p7_r07.jpg",
+  p7_r08: "assets/p7_r08.jpg",
+  p7_c01: "assets/p7_c01.jpg",
+  p7_c02: "assets/p7_c02.jpg",
+  p7_c03: "assets/p7_c03.jpg",
+  p7_c04: "assets/p7_c04.jpg",
   tex_carvalho_treviso: "assets/tex_carvalho_treviso.jpg"
 };
 
@@ -42,9 +54,24 @@ const PROJECTS = [
       "Linha de mobiliário corporativo em estilo industrial contemporâneo, combinando quadros estruturais em metalon grafite fosco com tampos e prateleiras em MDF Carvalho Treviso. Inclui aparador multiuso para copa com três níveis e aparadores traseiros, além de bancadas ergonômicas de alta resistência para múltiplas estações de trabalho.",
     gallery: [
       { src: ASSET_MAP.p7_hero, caption: "Sala de estar com forro, painéis e nicho iluminado em MDF Carvalho Treviso" },
-      { src: ASSET_MAP.p7_02, caption: "Bancada corporativa multi-monitores com tampo amadeirado e estrutura metálica" },
-      { src: ASSET_MAP.p7_03, caption: "Perspectiva superior evidenciando os três níveis de prateleiras e acabamento limpo" },
-      { src: ASSET_MAP.p7_04, caption: "Detalhe de encaixe entre o quadro metálico soldado e o tampo com rodabanca" }
+      // Sala de Reunião
+      { src: ASSET_MAP.p7_r01, caption: "Sala de reunião · Mesa em Carvalho Treviso com faixa central em pedra e estrutura metálica grafite" },
+      { src: ASSET_MAP.p7_r02, caption: "Sala de reunião · Vista diagonal da mesa para 8 lugares com estantes douradas ao fundo" },
+      { src: ASSET_MAP.p7_r03, caption: "Sala de reunião · Painel de TV e estantes metálicas douradas com prateleiras em pedra" },
+      { src: ASSET_MAP.p7_r04, caption: "Sala de reunião · Perspectiva lateral da mesa com quadro estrutural em metalon" },
+      { src: ASSET_MAP.p7_r05, caption: "Sala de reunião · Detalhe do encontro entre o tampo amadeirado e a faixa em pedra" },
+      { src: ASSET_MAP.p7_r06, caption: "Sala de reunião · Estante lateral em metal dourado com prateleiras padrão pedra" },
+      { src: ASSET_MAP.p7_r07, caption: "Sala de reunião · Prateleiras suspensas com iluminação embutida sobre a parede azul" },
+      { src: ASSET_MAP.p7_r08, caption: "Sala de reunião · Detalhe do nicho dourado com prateleiras em pedra" },
+      // Copa
+      { src: ASSET_MAP.p7_c01, caption: "Copa · Aparador industrial em metalon grafite e Carvalho Treviso integrado ao ambiente" },
+      { src: ASSET_MAP.p7_c02, caption: "Copa · Vista frontal do aparador com três níveis de prateleiras" },
+      { src: ASSET_MAP.p7_c03, caption: "Copa · Aparador duplo com prateleiras amadeiradas e estrutura metálica" },
+      { src: ASSET_MAP.p7_c04, caption: "Copa · Perspectiva lateral evidenciando os três níveis do aparador" },
+      { src: ASSET_MAP.p7_03, caption: "Copa · Perspectiva superior evidenciando os três níveis de prateleiras e acabamento limpo" },
+      { src: ASSET_MAP.p7_04, caption: "Copa · Detalhe de encaixe entre o quadro metálico soldado e o tampo com rodabanca" },
+      // Estações de Trabalho
+      { src: ASSET_MAP.p7_02, caption: "Estações de trabalho · Bancada multi-monitores com tampo amadeirado e estrutura metálica" }
     ],
     materials: [
       { name: "Carvalho Treviso", spec: "MDF 18/25mm · Fita de borda PVC 2mm", color: "#d7be9e", texture: ASSET_MAP.tex_carvalho_treviso },
@@ -666,7 +693,7 @@ function renderCaseStudy(projectId) {
                 </div>
                 <figcaption>
                   <span>${photo.caption}</span>
-                  <span class="mono">0${i + 2}</span>
+                  <span class="mono">${String(i + 2).padStart(2, "0")}</span>
                 </figcaption>
               </figure>
             `
