@@ -22,7 +22,8 @@ const ASSET_MAP = window.__EMBEDDED_ASSETS__ || {
   p7_hero: "assets/p7_hero.jpg",
   p7_02: "assets/p7_02.jpg",
   p7_03: "assets/p7_03.jpg",
-  p7_04: "assets/p7_04.jpg"
+  p7_04: "assets/p7_04.jpg",
+  tex_carvalho_treviso: "assets/tex_carvalho_treviso.jpg"
 };
 
 const PROJECTS = [
@@ -46,7 +47,7 @@ const PROJECTS = [
       { src: ASSET_MAP.p7_04, caption: "Detalhe de encaixe entre o quadro metálico soldado e o tampo com rodabanca" }
     ],
     materials: [
-      { name: "Carvalho Treviso", spec: "MDF 18/25mm · Fita de borda PVC 2mm", color: "#d7be9e" },
+      { name: "Carvalho Treviso", spec: "MDF 18/25mm · Fita de borda PVC 2mm", color: "#d7be9e", texture: ASSET_MAP.tex_carvalho_treviso },
       { name: "Metalon Grafite", spec: "Aço carbono com pintura epóxi fosca", color: "#3d4247" },
       { name: "Pés Niveladores", spec: "Regulagem fina de piso para estabilidade total", color: "#1c1e21" }
     ],
@@ -683,7 +684,7 @@ function renderCaseStudy(projectId) {
           .map(
             (m) => `
             <div class="swatch-card">
-              <div class="swatch-card__tone" style="background:${m.color}"></div>
+              <div class="swatch-card__tone" style="background:${m.texture ? `${m.color} url('${m.texture}') center/cover no-repeat` : m.color}"></div>
               <div class="swatch-card__body">
                 <h3 class="swatch-card__name">${m.name}</h3>
                 <p class="swatch-card__spec">${m.spec}</p>
