@@ -29,7 +29,7 @@ const PROJECTS = [
   {
     id: "mobiliario-industrial-corporativo",
     index: "01",
-    title: "Linha Industrial",
+    title: "Carvalho Treviso",
     subtitle: "Serralheria Grafite & Marcenaria Corporativa",
     category: "Corporativo",
     tags: ["Corporativo", "Comercial", "Sob Medida"],
@@ -38,15 +38,15 @@ const PROJECTS = [
     scope: "Aparador de Copa, Estações de Trabalho & Bancadas",
     hero: ASSET_MAP.p7_hero,
     summary:
-      "Linha de mobiliário corporativo em estilo industrial contemporâneo, combinando quadros estruturais em metalon grafite fosco com tampos e prateleiras em MDF amadeirado claro. Inclui aparador multiuso para copa com três níveis e aparadores traseiros, além de bancadas ergonômicas de alta resistência para múltiplas estações de trabalho.",
+      "Linha de mobiliário corporativo em estilo industrial contemporâneo, combinando quadros estruturais em metalon grafite fosco com tampos e prateleiras em MDF Carvalho Treviso. Inclui aparador multiuso para copa com três níveis e aparadores traseiros, além de bancadas ergonômicas de alta resistência para múltiplas estações de trabalho.",
     gallery: [
-      { src: ASSET_MAP.p7_hero, caption: "Aparador industrial para copa corporativa em metalon grafite e madeira clara" },
+      { src: ASSET_MAP.p7_hero, caption: "Sala de estar com forro, painéis e nicho iluminado em MDF Carvalho Treviso" },
       { src: ASSET_MAP.p7_02, caption: "Bancada corporativa multi-monitores com tampo amadeirado e estrutura metálica" },
       { src: ASSET_MAP.p7_03, caption: "Perspectiva superior evidenciando os três níveis de prateleiras e acabamento limpo" },
       { src: ASSET_MAP.p7_04, caption: "Detalhe de encaixe entre o quadro metálico soldado e o tampo com rodabanca" }
     ],
     materials: [
-      { name: "Amadeirado Claro", spec: "MDF 18/25mm · Fita de borda PVC 2mm", color: "#d7be9e" },
+      { name: "Carvalho Treviso", spec: "MDF 18/25mm · Fita de borda PVC 2mm", color: "#d7be9e" },
       { name: "Metalon Grafite", spec: "Aço carbono com pintura epóxi fosca", color: "#3d4247" },
       { name: "Pés Niveladores", spec: "Regulagem fina de piso para estabilidade total", color: "#1c1e21" }
     ],
@@ -59,7 +59,7 @@ const PROJECTS = [
     credits: [
       ["Marcenaria & Serralheria", SITE_CONFIG.brand],
       ["Tipologia", "Corporativo · Copa & Estações de Trabalho"],
-      ["Acabamento Principal", "MDF Amadeirado + Aço Grafite Fosco"],
+      ["Acabamento Principal", "MDF Carvalho Treviso + Aço Grafite Fosco"],
       ["Diferencial", "Alta durabilidade estrutural e encaixe milimétrico madeira-metal"],
       ["Ano", "2026"]
     ]
